@@ -46,18 +46,6 @@ How to Implement yourself:
                 sudo pip install pyserial
             Import into code and use library
 
-Pictures:
-![](https://drive.google.com/open?id=12QxmY_3kDJ3ZVi-e7CWoyAvkd4FhdjK2)
-![](https://drive.google.com/open?id=1NkCZebUfDxEOTlwZad-pVCRYKh9EPbUp)
-
-
-
-
-
-
-
-
-
 Problems:
     The main problem I experienced during my design was the accelerometer itself. The LIS3DH accelerometer does not work well with a Raspberry Pi and must be connected directly to the Pi. I initially tried using the accelerometer connected through a breadboard and having it pass data wirelessly through a transmitter/receiver chips. However, I found out that the sensor would not work unless it was connected directly to the GPIO of the Pi.
     The sensor is also very sensitive and can throw I/O errors easily if it experienced rough movement. This made it so I was unable to demo it with an actual barbell.
