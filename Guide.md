@@ -1,8 +1,8 @@
 How to Implement yourself:
     Part List:
-        1. Accelerometer (preferably not LIS3DH, I will mention why later)
-        2. Raspberry Pi 3 w/ Rasbian 
-        3. Wires
+*         1. Accelerometer (preferably not LIS3DH, I will mention why later)
+*         2. Raspberry Pi 3 w/ Rasbian 
+*         3. Wires
 
     Libraries:
         1. LIS3DH library from https://github.com/mattdy/python-lis3dh 
