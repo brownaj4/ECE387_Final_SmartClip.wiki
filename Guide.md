@@ -36,3 +36,5 @@ How to Implement yourself:
             Type in terminal
                 sudo pip install pyserial
             Import into code and use library
+
+Pictures found in code repository!
