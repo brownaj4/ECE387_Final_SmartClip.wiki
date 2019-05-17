@@ -1,0 +1,1 @@
+LIS3DH library: https://github.com/mattdy/python-lis3dh
